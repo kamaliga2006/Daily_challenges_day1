@@ -1,0 +1,65 @@
+Write a C Program to Print Welcome.
+
+
+
+Program:
+
+#include <stdio.h>
+
+Int main() {
+
+    Printf(“Welcome”);
+
+    Return 0;
+
+}
+2..Write a C Program to Print the given Message.
+#include <stdio.h>
+int main() {
+    char message[100];
+    printf("Enter a message: ");
+    scanf("%[^\n]", message);  
+    printf("Your message: %s\n", message);
+    return 0;
+}
+3.Write a C Program to Print the given word.
+
+Program:
+
+#include <stdio.h>
+
+Int main() {
+
+Char word[50];
+
+Scanf(“%s”, word);
+
+Printf(“Hello %s\n”, word);
+
+Return 0;}
+4..Write a C Program to print the given integer number.
+#include <stdio.h>
+Int main() {
+    Int num;
+    Scanf(“%d”, &num);
+    Printf(“The given integer is: %d\n”, num);
+    Return 0;
+}
+5.Write a C Program to print the given fractional(float) number.
+#include <stdio.h>
+Int main() {
+    Float num;
+   Scanf(“%f”, &num);
+    Printf(“The given fractional number is: %f”, num);
+    Return 0;
+}
+6.Write a C Program to print the given fractional(float) number in 2 digit decimal format.
+#include <stdio.h>
+Int main() {
+    Float num;
+ Scanf(“%f”, &num);
+    Printf(“The number in 2 decimal places is: %.2f”, num);
+    Return 0;
+}
+
+
